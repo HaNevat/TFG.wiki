@@ -6,8 +6,15 @@ Given a set of m samples represent by n-dimensional feature vector, the entire d
 biclustering and cocustering
 http://scikit-learn.org/stable/modules/biclustering.html
 
-## PCA
+## PCA Principal Component Analysis
 Given a matrix X = (X1,...,Xn) € Rmxn
 If Cx is the covariance matrix of X
 the eigentvecotrs of the eigentvalues of Cx will give the directions with the highest variance, and so "the most relevant data" components of X. 
 Also, each vap accounts for a percentage of the total variance of X, and the point is to select only the most relevant vaps, that accounts for, say, 90% of the variance. 
+
+## SVD 
+
+## NMF
+
+## LDA Latent Dirichlet Allocation
+Instead of running PCA, you could try Latent Dirichlet Allocation (LDA), which decomposes the document-word matrix into a document-topic and topic-word matrix
