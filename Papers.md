@@ -69,7 +69,7 @@ elements of the retrieved playlists are then combined to generate a new playlist
 given seed track.
 
 ## Discrete Optimization
-_Given a set of tracks, their characteristics, and a set of explicitly specified _
+_Given a set of tracks, their characteristics, and a set of explicitly specified_
 _constraints capturing the desired characteristics, the goal is to create one arbitrary or_
 _an optimal sequence of tracks that satisfies the constraints._
 
