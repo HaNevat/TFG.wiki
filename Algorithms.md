@@ -12,6 +12,14 @@ If Cx is the covariance matrix of X
 the eigentvecotrs of the eigentvalues of Cx will give the directions with the highest variance, and so "the most relevant data" components of X. 
 Also, each vap accounts for a percentage of the total variance of X, and the point is to select only the most relevant vaps, that accounts for, say, 90% of the variance. 
 
+## t-SNE t-Distributed Stochastic Neighbor Embedding
+ The goal is to take a set of points in a high-dimensional space and find a faithful representation of those points in a lower-dimensional space, typically the 2D plane. The algorithm is non-linear and adapts to the underlying data, performing different transformations on different regions. A second feature of t-SNE is a tuneable parameter, “perplexity,” which says (loosely) how to balance attention between local and global aspects of your data. The parameter is, in a sense, a guess about the number of close neighbors each point has. 
+ - the perplexity really should be smaller than the number of points
+ - iterate until reaching a stable configuration.
+ - Cluster sizes in a t-SNE plot mean nothing
+ - Distances between clusters might not mean anything
+https://distill.pub/2016/misread-tsne/
+
 ## SVD 
 
 ## NMF
