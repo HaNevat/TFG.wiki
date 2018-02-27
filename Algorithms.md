@@ -26,3 +26,5 @@ https://distill.pub/2016/misread-tsne/
 
 ## LDA Latent Dirichlet Allocation
 Instead of running PCA, you could try Latent Dirichlet Allocation (LDA), which decomposes the document-word matrix into a document-topic and topic-word matrix
+
+## Apriori
