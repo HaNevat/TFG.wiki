@@ -28,8 +28,35 @@ _that contain some of these tracks_
 
 
 ## Frequent Pattern Mining
+_The neighborhood-based method for playlist generation mentioned previously relies on_
+_the co-occurrence of items in playlist, global patterns in the data_
+_Association rules are often applied for shopping basket analysis problems and have the form A ,B, where both A and B are sets of items and the rule expresses “whenever A was bought, also the items in B were_
+* **Mining association rules between sets of items in large databases**
+* **Mining sequential patterns**
+
+_Markov models of order n-1 in which the transition probabilities are derived_
+_from the track co-occurrences_
+* **Automatic playlist composition in a dynamic music landscape** propose to train a trigram
+model (n-grams with n = 3) on playlists made by DJs.
+* **Playlist prediction via metric embedding** bigram model smoothed with the Witten-Bell discounting in a comparative evaluation
+* **Context-aware music recommendation based on latent topic sequential patterns** mine sequential patterns of
+latent topics based on the tags attached to the tracks
+
 
 ## Satistical Models
+* **The natural language of playlists** Compare Markov models based on a uniform distribution, artist popularity,
+tags, and the audio signal. The experiments show that artist popularity leads to the
+best results in terms of the average log-likelihood measure
+* **Playlist prediction via metric embedding** The authors represent tracks as points in the Euclidean space and derive the transition probabilities based on the Euclidean distance. The coordinates of the track are
+learned using a likelihood maximization heuristic
+* **Learning to embed songs and tags for playlist prediction** extension of the previous + tag info
+* **Hypergraph models of playlist dialects** walks on a hypergraph. The weights of the edges are learned using the
+L-BFGS-B algorithm
+* **Statisticalmodels of music-listening sessions in social media** two models—the taste model and the session model—
+are proposed. Both models select tracks based on distributions over tracks using latent
+clusters that were obtained by applying latent Dirichlet allocation
+* **Personalized text-based music retrieval** the latent clusters can also incorporate tag information, which allows the use of queries for specifying preferences.
+
 
 ## Case_Based Reasoning
 
