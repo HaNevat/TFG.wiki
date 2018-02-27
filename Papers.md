@@ -59,7 +59,28 @@ clusters that were obtained by applying latent Dirichlet allocation
 
 
 ## Case_Based Reasoning
+_The general idea of case-based reasoning techniques is to exploit information about_
+_problem settings (cases) encountered in the past to solve new problems_
+* **Case-based sequential ordering of songs for playlist recommendation** The case base in their scenario consists of a set of playlists created by a user community. Within these playlists, frequent subsequences
+(patterns) are identified. In contrast to typical case-based reasoning approaches, the
+goal of their work is not to find the most similar playlists given some seed track, but
+to find those considered to be the most “useful,” for example, in terms of diversity. The
+elements of the retrieved playlists are then combined to generate a new playlist for a
+given seed track.
 
 ## Discrete Optimization
+_Given a set of tracks, their characteristics, and a set of explicitly specified _
+_constraints capturing the desired characteristics, the goal is to create one arbitrary or_
+_an optimal sequence of tracks that satisfies the constraints._
+
+* **User-defined music sequence retrieval  && A network flowmodel for playlist generation** the problem is modeled as an integer linear program
+* **combinatorial approach to content-based music selection** model the task as a constraint satisfaction problem (CSP) and apply the existing search algorithms to select sequences of tracks that satisfy various constraints,
+in that case from a comparably small catalogue.
 
 ## Hybrid Techniques
+_hybridization is often used to combine the advantages of different techniques and at the same time avoid the drawbacks of individual techniques_
+* **Hybrid recommender systems: Survey and experiments** classification in seven categories for hybridization
+* **The natural language of playlists** use a weighted hybridization approach—a mixture model—that
+combines algorithms that rely on track similarity, track familiarity, and the uniform distribution.
+* **AWeb recommender system for recommending, predicting and personalizing music playlists** combine a multicriteria kNN-based collaborative filtering algorithm with an ontologybased
+item similarity approach.
