@@ -14,6 +14,7 @@ Also, each vap accounts for a percentage of the total variance of X, and the poi
 
 ##SVD Truncated Singular Value Decomposition 
 Truncated Singular Value Decomposition (SVD) is a matrix factorization technique that factors a matrix M into the three matrices U, Σ, and V. This is very similar to PCA, excepting that the factorization for SVD is done on the data matrix, whereas for PCA, the factorization is done on the covariance matrix. Typically, SVD is used under the hood to find the principle components of a matrix.
+Now, from the theory of linear algebra, there exists a decomposition of X such that U and V are orthogonal matrices and M  is a diagonal matrix. This is called a singular value decomposition (SVD)
 
 ## t-SNE t-Distributed Stochastic Neighbor Embedding
  The goal is to take a set of points in a high-dimensional space and find a faithful representation of those points in a lower-dimensional space, typically the 2D plane. The algorithm is non-linear and adapts to the underlying data, performing different transformations on different regions. A second feature of t-SNE is a tuneable parameter, “perplexity,” which says (loosely) how to balance attention between local and global aspects of your data. The parameter is, in a sense, a guess about the number of close neighbors each point has. 
