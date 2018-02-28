@@ -1,5 +1,5 @@
 ## Similarity Based Algorithms
-_These papers rely on audio-based similarity distance function _
+_These papers rely on audio-based similarity distance function_
 * **Music recommendation from song sets** Using acoustic-based similarity measure, a model for each song set is built and the algorithm recommends new songs according to their distance from this model. 
 
 * **Measuring playlist diversity for recommendation systems** For each song in the playlist we calculate a set of (acoustic) features, optimized for genre recognition, and represent the song as a single point in a multidimensional genre-space. Given the points for a set of songs, we fit an ellipsoid to the data, and then describe the diversity of the playlist by calculating the volume of the enclosing ellipsoid.Playlists tend to be less diverse than a genre.
@@ -18,8 +18,8 @@ _rating matrix. The idea is that when we are given a playlist that currently is 
 _constructed, we consider the set of already-selected tracks as the positive ratings. Then,_
 _we can for example apply a nearest-neighbor approach and look for similar playlists_
 _that contain some of these tracks_
-* **Bayesian personalized ranking from implicit feedback**
-* **Context-aware music recommendation based on latent topic sequential patterns**
+* **Bayesian personalized ranking from implicit feedback** item recomendation + implicit feedback
+* **Context-aware music recommendation based on latent topic sequential patterns** to read
 
 
 ## Frequent Pattern Mining
