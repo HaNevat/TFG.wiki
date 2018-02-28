@@ -22,16 +22,16 @@ _rating matrix. consider the set of already-selected tracks as the positive rati
 _The neighborhood-based method for playlist generation mentioned previously relies on_
 _the co-occurrence of items in playlist, global patterns in the data_
 _Association rules are often applied for shopping basket analysis problems and have the form A ,B, where both A and B are sets of items and the rule expresses “whenever A was bought, also the items in B were_
-* **Mining association rules between sets of items in large databases**
+* **Mining association rules between sets of items in large databases** not music related
 * **Mining sequential patterns**
 
 _Markov models of order n-1 in which the transition probabilities are derived_
 _from the track co-occurrences_
 * **Automatic playlist composition in a dynamic music landscape** propose to train a trigram
 model (n-grams with n = 3) on playlists made by DJs.
-* **Playlist prediction via metric embedding** bigram model smoothed with the Witten-Bell discounting in a comparative evaluation
+* **Playlist prediction via metric embedding** Latent Markov Embedding (LME) INTERESTING to reread
 * **Context-aware music recommendation based on latent topic sequential patterns** mine sequential patterns of
-latent topics based on the tags attached to the tracks
+latent topics based on the tags attached to the tracks to read
 
 
 ## Satistical Models
