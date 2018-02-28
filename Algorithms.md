@@ -12,7 +12,7 @@ If Cx is the covariance matrix of X
 the eigentvecotrs of the eigentvalues of Cx will give the directions with the highest variance, and so "the most relevant data" components of X. 
 Also, each vap accounts for a percentage of the total variance of X, and the point is to select only the most relevant vaps, that accounts for, say, 90% of the variance. 
 
-##SVD Truncated Singular Value Decomposition 
+## SVD Truncated Singular Value Decomposition 
 Truncated Singular Value Decomposition (SVD) is a matrix factorization technique that factors a matrix M into the three matrices U, Σ, and V. This is very similar to PCA, excepting that the factorization for SVD is done on the data matrix, whereas for PCA, the factorization is done on the covariance matrix. Typically, SVD is used under the hood to find the principle components of a matrix.
 Now, from the theory of linear algebra, there exists a decomposition of X such that U and V are orthogonal matrices and M  is a diagonal matrix. This is called a singular value decomposition (SVD)
 
