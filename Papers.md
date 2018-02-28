@@ -1,18 +1,19 @@
 ## Similarity Based Algorithms
-* **Music recommendation from song sets** The coherence of the tracks is a typical quality criterion for playlists
-* **Measuring playlist diversity for recommendation systems** 
-
+_audio-based similarity_ 
 _The core of any similaritybased_
 _approach is its distance function, which characterizes the closeness of two tracks._
 _How the distance function is actually designed depends on the available data, which_
 _could include the raw audio signal along with the features that can be derived from it,_
 _but also metadata, such as the artists, the genres, playcounts, or ratings. Applied_
 _distances papers:_
-* **Dynamic playlist generation based on skipping
-behavior**
+* **Music recommendation from song sets** Using acoustic-based similarity measure, a model for each song set is built and the algorithm recommends new songs according to their distance from this model. 
 
-_One way to reduce the computational complexity is to rely only on artist similarities:_
-* **Accessing music collections via representative cluster prototypes in a hierarchical organization scheme**
+* **Measuring playlist diversity for recommendation systems** For each song in the playlist we calculate a set of (acoustic) features, optimized for genre recognition, and represent the song as a single point in a multidimensional genre-space. Given the points for a set of songs, we fit an ellipsoid to the data, and then describe the diversity of the playlist by calculating the volume of the enclosing ellipsoid.Playlists tend to be less diverse than a genre.
+
+* **Dynamic playlist generation based on skipping behavior** The seed song problem + immediate user feedback using audio-based similarity.Songs similar to skipped songs are removed, while songs similar to accepted ones are added to the playlist.
+
+* **Accessing music collections via representative cluster prototypes in a hierarchical organization scheme** 
+Structures the music using an unsupervised neural network algorithm that automatically organizes a given data set in a hierarchical manner: Growing Hierarchical Self-Organizing Map (GHSOM). Makes clusters and finds prototypical tracks for each cluster
 * **Social playlists and bottleneck measurements: Exploiting musician social graphs using content-based dissimilarity and pairwise maximum flow values**
 
 
