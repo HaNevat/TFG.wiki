@@ -35,12 +35,13 @@ latent topics based on the tags attached to the tracks to read
 
 
 ## Satistical Models
-* **The natural language of playlists** Compare Markov models based on a uniform distribution, artist popularity,
-tags, and the audio signal. The experiments show that artist popularity leads to the
-best results in terms of the average log-likelihood measure
-* **Playlist prediction via metric embedding** The authors represent tracks as points in the Euclidean space and derive the transition probabilities based on the Euclidean distance. The coordinates of the track are
-learned using a likelihood maximization heuristic
+* **The natural language of playlists** evaluation procedure for playlist generation algorithms, we characterize playlist algorithms as generative models of strings of songs belonging to some unknown language. We then develop an efficient algorithm to learn an optimal combination of simple playlist algorithms.
+
+* **Playlist prediction via metric embedding** The authors represent tracks as points in the Euclidean space and derive the transition probabilities based on the Euclidean distance. The coordinates of the track are learned using a likelihood maximization heuristic
 * **Learning to embed songs and tags for playlist prediction** extension of the previous + tag info
+probabilistic model for generating coherent playlists by embedding songs and social tags in a unified metric space. We show how the embedding can be learned from example playlists, providing the metric space with a probabilistic meaning for
+song/song, song/tag, and tag/tag distances. 
+
 * **Hypergraph models of playlist dialects** walks on a hypergraph. The weights of the edges are learned using the
 L-BFGS-B algorithm
 * **Statisticalmodels of music-listening sessions in social media** two models—the taste model and the session model—
