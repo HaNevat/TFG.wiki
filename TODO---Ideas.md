@@ -7,5 +7,8 @@
 
 fer clusters i guardarlos
 fer passar les playists pels clusters i obtenir clusters de playlists
-aplicar apriori en cada cluster de playlists
+aplicar apriori en cada cluster de playlists, guardar en dict amb clau cada canço i guardar la confinaça per cada cnaço amb ordre ascendent . no per cada canço guardarhi les aprelles trios, tal 
 donada un tros de playlist mirar a quin cluster pertany, i despres buscar dins lapriori daquest cluster, una parella per cada canço que than donat
+matiu simetrica esborrar la meitat 
+
+avaluar si les cançons duna playlist van a parar totes al mateix cluster
