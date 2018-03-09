@@ -12,3 +12,8 @@ donada un tros de playlist mirar a quin cluster pertany, i despres buscar dins l
 matiu simetrica esborrar la meitat 
 
 avaluar si les cançons duna playlist van a parar totes al mateix cluster
+
+
+per mirar si la matriu te sentit: oseno y tanimoto son muy tipicas en estos casos
+
+si surt soroll xq les coincidencies son massa random: fer matriu de playlists x cançons
