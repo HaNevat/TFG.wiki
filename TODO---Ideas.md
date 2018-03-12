@@ -19,3 +19,7 @@ per mirar si la matriu te sentit: oseno y tanimoto son muy tipicas en estos caso
 si surt soroll xq les coincidencies son massa random: fer matriu de playlists x cançons
 
 latent dirichlet allocation
+------------------
+week 6
+- matriu item playlist, i fer clustering de playlists i si cas dusuraris
+- mirar be metodes de reduccio per matrius sparse (slim  sparse linear models for t-n recomendation systems )
