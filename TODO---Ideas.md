@@ -24,3 +24,4 @@ week 6
 - matriu item playlist, i fer clustering de playlists i si cas dusuraris
 - mirar be metodes de reduccio per matrius sparse (slim  sparse linear models for t-n recomendation systems )
 - auto encoder mnist 
+- word - embedding 
