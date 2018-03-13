@@ -25,3 +25,5 @@ week 6
 - mirar be metodes de reduccio per matrius sparse (slim  sparse linear models for t-n recomendation systems )
 - auto encoder mnist 
 - word - embedding 
+
+kmodes, tanimoto, distancia del sinus
