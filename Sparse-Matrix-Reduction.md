@@ -14,3 +14,5 @@ tional Journal of Computer Science & Applications, 2006
 * Eigentaste: A Constant Time Collabo-
 rative Filtering Algorithm.
 * Improving regularized singular value decomposition for collaborative ltering.
+* Improving Regularized Singular Value Decomposition
+for Collaborative Filtering
