@@ -27,3 +27,8 @@ week 6
 - word - embedding 
 
 kmodes, tanimoto, distancia del sinus
+
+* K-Menas
+* K-Modes
+* K-medoids
+* Affinity propagation
