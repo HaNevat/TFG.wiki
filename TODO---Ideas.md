@@ -42,5 +42,8 @@ slim article
 papers impresos 
 youtube recsys 2016 
 i en general deep learning form matrix facotirzation
+i facoritzacio classica
+
+
 
 
