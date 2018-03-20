@@ -14,6 +14,7 @@ matiu simetrica esborrar la meitat
 avaluar si les cançons duna playlist van a parar totes al mateix cluster
 
 
+
 per mirar si la matriu te sentit: oseno y tanimoto son muy tipicas en estos casos
 
 si surt soroll xq les coincidencies son massa random: fer matriu de playlists x cançons
@@ -32,3 +33,14 @@ kmodes, tanimoto, distancia del sinus
 * K-Modes
 * K-medoids
 * Affinity propagation
+
+
+
+autoencoder matematic
+stocastic gradient descent 
+slim article
+papers impresos 
+youtube recsys 2016 
+i en general deep learning form matrix facotirzation
+
+
