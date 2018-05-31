@@ -11,3 +11,11 @@ DATE|	POSITION|	TEAM|	ENCERT|	RPREC RANK|	ORDRE|	NDCG RANK|	CLICKS|	CLICKS RANK|
 26/05/2018	29	Los Playlistos	0.129721	29	0.265586	30	4.184	27	118
 27/05/2018	52	Los Playlistos	0.034829	50	0.100697	49	13.518	55	50
 27/05/2018	9	Los Playlistos	0.034829	9	0.100697	9	13.518	9	3
+
+
+/***
+| __Animals__ | __Sports__ | __Fruits__ |
+|-------------|------------|------------|
+| Cat         | Soccer     | Apple      |
+| Dog         | Basketball | Orange     |
+***/
