@@ -10,6 +10,9 @@
 |24/05/2018|	46    |	0.048003|0.116618|  13.592     |model = 300, min= 5, shuffle,by titles similarity>0.7           |
 |26/05/2018|	29    | 0.129721|0.265586|  4.184      |model = 300, min= 5, shuffle,by titles similarity>0.6 top 60    |  
 |29/05/2018|	22    |	0.144135|0.296746|  3.3088     |model = 300, min= 5, shuffle,by titles only best title	        |
+|01/06/2018|	30    |	0.130084|0.287972|  3.0432     |1 track: model=100, else: model=300, by titles only best title  |
+
+
 
 
 
