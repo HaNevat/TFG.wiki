@@ -17,6 +17,7 @@
 |06/06/2018|	      |         |        |             |model 300, title top 10 weighted, if sim>0.5    PROBLEM.        |
 
 
+
 		
 
 
