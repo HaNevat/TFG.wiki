@@ -14,7 +14,6 @@
 |02/06/2018|	42    |	0.089194|0.199776|  7.8894     |TITLE top 100 if similarity>0.95, no title: 500 most popular tr.|
 |03/06/2018|	32    |	0.108556|0.238199|  5.8612     |model 300, title top 60 if sim>0.65 PROBLEM:SYMBOLS ERASED MODEL|                          
 |04/06/2018|	33    |0.1107876|0.239769|  5.7314     |model 300, title top 60 if sim>0.85 PROBLEM.                    |         |05/06/2018|	38    |0.106629 |0.239894|  61.672     |model 300, title top 20 weighted    PROBLEM.                    |
-|06/06/2018|	      |         |        |             |model 300, title top 10 weighted, if sim>0.5    PROBLEM.        |
 |14/06/2018| 25/85    |0.176784 |0.314632|    2.9642   |model 300, title top 20 weighted, if sim>0.65                   |
 
 
