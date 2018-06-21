@@ -18,7 +18,7 @@
 |14/06/2018| 26/88    |0.177398 |0.314831|    2.953   |model 300, title top 1 (if not enough, popular tracks)          |
 |17/06/2018| 39/92    |0.154759 |0.296482|    2.8498   |model 300, title top 10, sim>0.7  artists, order by pop        |
 |18/06/2018| 42/95    |0.154807 |0.296177|    2.8572   |model 300, title top all sim>0.95  artists, order by pop       |
-|20/06/2018| 27/97    |0.180871 |0.323498|    2.7918   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1                                              
+|20/06/2018| 27/97    |0.180871 |0.323498|    2.7918   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1, (if not enough, popular tracks)                                             
 |
 
 
