@@ -19,7 +19,7 @@
 |17/06/2018| 39/92    |0.154759 |0.296482|    2.8498   |model 300, title top 10, sim>0.7  artists, order by pop (if not enough, mess)        |
 |18/06/2018| 42/95    |0.154807 |0.296177|    2.8572   |model 300, title top all sim>0.95  artists, order by pop (if not enough, mess)     |
 |20/06/2018| 27/97    |0.180871 |0.323498|    2.7918   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1, (if not enough, popular tracks)                                             
-|21/06/2018| 27/97    |0.182338 |0.301889|    2.523   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1, (if not enough, popular tracks). For playlist with tracks mix similar songs with songs from similar playlists                                             
+|21/06/2018| 29/97    |0.182338 |0.301889|    2.523   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1, (if not enough, popular tracks). For playlist with tracks mix similar songs with songs from similar playlists                                             
 |
 
 
