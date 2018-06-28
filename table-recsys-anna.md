@@ -22,7 +22,8 @@
 |21/06/2018| 29/97    |0.182338 |0.301889|    2.523   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1, (if not enough, popular tracks). For playlist with tracks mix similar songs with songs from similar playlists                                             
 |23/06/2018| 42/98    |0.164292 |0.300953|    2.8416   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1, (if not enough, popular tracks). For playlist with tracks mix similar songs with songs from similar playlists. For playlist with 5 or 10 songs, take songs close the given ones.                                             
 |24/06/2018| 48/98    |0.184328 |0.325737|    2.4676   |model 300, title top 10, sim>0.95, no artists, filtered by sigmas < 0.1, (if not enough, popular tracks). For playlist with tracks mix similar songs with songs from similar playlists                                             
-|25/06/2018| 28/99    |0.184648 |0.325902|   2.456   |model 300, title top 10, sim>0.95, artists, filtered by sigmas < 0.1, (if not enough, top 20). For playlist with tracks mix similar songs with songs from similar playlists                                             
+|25/06/2018| 28/99    |0.184648 |0.325902|   2.456   |model 300, title top 10, sim>0.95, artists, filtered by sigmas < 0.1, (if not enough, top 20). For playlist with tracks mix similar songs with songs from similar playlists
+|27/06/2018| 26/102    | 0.1888 | 0.337484 |   2.4354   |model 300, title top 10, sim>0.6, artists, filtered by sigmas < 0.1, (if not enough, top 20). Borda within tracks and playlist                                          
 |
 
 
